@@ -220,11 +220,13 @@ export const events = [
         sortDate: "2025-01-01",
         thumbnail: "/AI Awarness Campaign/Aisect AI Literacy Mission/Bus Pictures-20251115T081025Z-1-001/Bus Pictures/DSC00741.JPG",
         images: [
-            "/AI Awarness Campaign/Aisect AI Literacy Mission/Bus Pictures-20251115T081025Z-1-001/Bus Pictures/DSC00741.JPG",
-            "/AI Awarness Campaign/Aisect AI Literacy Mission/SGSU Training Pictures & Videos -20251115T081046Z-1-001/SGSU Training Pictures & Videos/557898829_766480759713319_1613381700938399737_n.jpg",
-            "/AI Awarness Campaign/Aisect AI Literacy Mission/SGSU Training Pictures & Videos -20251115T081046Z-1-001/SGSU Training Pictures & Videos/548211261_748288061532589_2712983570258812373_n (1).jpg",
-            "/AI Awarness Campaign/Aisect AI Literacy Mission/SGSU Training Pictures & Videos -20251115T081046Z-1-001/SGSU Training Pictures & Videos/536279221_725122867182442_8044197018906426108_n.jpg",
-            "/AI Awarness Campaign/Aisect AI Literacy Mission/SGSU Training Pictures & Videos -20251115T081046Z-1-001/SGSU Training Pictures & Videos/545591768_748288698199192_5563046385691988280_n.jpg"
+            "/AI Awarness Campaign/Aisect AI Literacy Mission/WhatsApp Image 2026-01-29 at 6.41.20 PM (1).jpeg",
+            "/AI Awarness Campaign/Aisect AI Literacy Mission/WhatsApp Image 2026-01-29 at 6.41.20 PM.jpeg",
+            "/AI Awarness Campaign/Aisect AI Literacy Mission/WhatsApp Image 2026-01-29 at 6.41.21 PM (1).jpeg",
+            "/AI Awarness Campaign/Aisect AI Literacy Mission/WhatsApp Image 2026-01-29 at 6.41.21 PM (2).jpeg",
+            "/AI Awarness Campaign/Aisect AI Literacy Mission/WhatsApp Image 2026-01-29 at 6.41.21 PM.jpeg",
+            "/AI Awarness Campaign/Aisect AI Literacy Mission/WhatsApp Image 2026-01-29 at 6.41.22 PM.jpeg",
+
         ]
     }
 ];
